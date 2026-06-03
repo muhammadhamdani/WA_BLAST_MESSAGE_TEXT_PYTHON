@@ -1,0 +1,14 @@
+Yth. Bapak/Ibu {nama},
+
+Semoga Bapak/Ibu dalam keadaan sehat dan berbahagia.
+
+Kami ingin mengingatkan bahwa terdapat tagihan sebesar *{nominal}*.
+
+Apabila pembayaran telah dilakukan, mohon abaikan pesan ini. Jika belum, kami mengharapkan kesediaan Bapak/Ibu untuk menyelesaikan pembayaran sesuai ketentuan yang berlaku.
+
+Apabila memerlukan informasi lebih lanjut, silakan menghubungi tim kami.
+
+Terima kasih atas perhatian dan kerja samanya.
+
+Salam hormat,
+Tim IT
